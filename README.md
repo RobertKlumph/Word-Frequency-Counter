@@ -1,4 +1,5 @@
 # Word Frequency Counter
+**Author:** Robert Klumph
 
 ## Description:
 The Word Frequency Counter is a Python program that goes through text files and identifies the ten most frequently used words. 
